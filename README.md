@@ -1,4 +1,4 @@
-# OctoBot - Free Open Source Crypto Trading Bot
+# OctoBot - user pansonal Source Crypto Trading Bot
 
 [![PyPI](https://img.shields.io/pypi/v/OctoBot.svg?logo=pypi)](https://pypi.org/project/OctoBot)
 [![Downloads](https://pepy.tech/badge/octobot/month)](https://pepy.tech/project/octobot)
